@@ -1,0 +1,110 @@
+[
+ {
+  "file": "01-cuspire.svg",
+  "title": "CUSpire",
+  "desc": "Credit unions pool ideas and costs to build what none could afford alone. Server-rendered on Workers with D1 and R2 underneath, tickets mirrored to GitHub, and the database migrated on every deploy.",
+  "page": null,
+  "href": "http://www.cuspire.com",
+  "size": "27k lines",
+  "tier": "mid"
+ },
+ {
+  "file": "02-engagement.svg",
+  "title": "Engagement",
+  "desc": "55 staff tools on one library of about 240 components, driven by 114 PowerOn programs. A call graph of the PowerOn code works out which programs need reinstalling after any change.",
+  "page": "engagement",
+  "href": null,
+  "size": "217k lines",
+  "tier": "xl"
+ },
+ {
+  "file": "03-reports.svg",
+  "title": "Reports & KPIs",
+  "desc": "KPI tiles with goals and On / Watch / Off status, 25 months of trends, branch comparisons and account survival curves. Built from nightly extract jobs, drillable, printable, one click to Excel.",
+  "page": "reports",
+  "href": null,
+  "size": "14k lines",
+  "tier": "mid"
+ },
+ {
+  "file": "04-banno.svg",
+  "title": "Banno Growth Widgets",
+  "desc": "A rules engine decides what each member sees inside Banno online banking. Versioned publishing with diffs and rollback, A/B tests, funnels, and an emergency-loan flow through to e-sign.",
+  "page": "banno",
+  "href": null,
+  "size": "35k lines",
+  "tier": "mid"
+ },
+ {
+  "file": "05-symdev.svg",
+  "title": "SymDev",
+  "desc": "Tokenizer, analyzer and formatter written from scratch, an SSH session into Symitar, a VS Code extension, and a GitHub Action that checks every pull request on a test Sym.",
+  "page": "symdev",
+  "href": null,
+  "size": "40k lines",
+  "tier": "mid"
+ },
+ {
+  "file": "06-opening.svg",
+  "title": "Account Opening",
+  "desc": "Two questions pick the best-fit account. Texted code, hosted ID check, joint owners and minors with guardians, then writes through Symitar's APIs. Staff get a needs-attention queue and a funnel report.",
+  "page": "account-opening",
+  "href": null,
+  "size": "6k lines",
+  "tier": "compact"
+ },
+ {
+  "file": "07-skip.svg",
+  "title": "Skip-a-Pay",
+  "desc": "One rules engine behind both Banno and Episys: the same skip-a-payment logic on the member's phone and on the teller's screen, with every rule a setting.",
+  "page": "skip-a-pay",
+  "href": null,
+  "size": "7k lines",
+  "tier": "compact"
+ },
+ {
+  "file": "08-laravel.svg",
+  "title": "Cuspire on Laravel",
+  "desc": "An accountability layer over the core's API: every posting audited, a needs-attention queue, tickets and a Filament console, on a typed SymXchange client of 1,300+ classes. PHPStan strict and mutation testing.",
+  "page": null,
+  "href": null,
+  "size": "1,700 commits",
+  "tier": "large"
+ },
+ {
+  "file": "09-vendors.svg",
+  "title": "Vendor Risk",
+  "desc": "Every document gets its own durable workflow: injection screen, classify, extract to a strict schema, verify against the text, match to a vendor. One database and one bucket per credit union.",
+  "page": null,
+  "href": null,
+  "size": "76k lines",
+  "tier": "large"
+ },
+ {
+  "file": "10-rewardsrefi.svg",
+  "title": "RewardsRefi",
+  "desc": "Live auto-refinance rates for 71 of 73 Washington credit unions, with no credit pull on the shopper. Leads route to the best-fit partner, and a shopper who isn't approved is offered the next one.",
+  "page": null,
+  "href": null,
+  "size": "92k lines",
+  "tier": "large"
+ },
+ {
+  "file": "11-expense.svg",
+  "title": "Expense Reimbursement",
+  "desc": "Approval limits, batching, and payouts that post straight to the employee's share at the core.",
+  "page": null,
+  "href": null,
+  "size": "10k lines",
+  "tier": "mid"
+ },
+ {
+  "file": "12-voice.svg",
+  "title": "Voice Line",
+  "desc": "Speech in and out inside a Durable Object. Agents post questions over HTTP, a bridge relays my answers into their coding sessions, and a Mattermost plugin starts the call.",
+  "page": null,
+  "href": null,
+  "size": "20k lines",
+  "tier": "mid"
+ }
+]

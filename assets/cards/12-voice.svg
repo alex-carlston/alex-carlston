@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="Voice Line: Speech in and out inside a Durable Object. Agents post questions over HTTP, a bridge relays my answers into their coding sessions, and a Mattermost plugin starts the call. Stack: Workers · Agents SDK · D1">
+<title>Voice Line</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a684ff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#a684ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#a684ff"/><stop offset="1" stop-color="#a684ff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<line x1="449.1" y1="57.5" x2="451.5" y2="34.7" stroke="#a684ff" stroke-opacity=".5"/><line x1="451.5" y1="34.7" x2="484.4" y2="36.4" stroke="#a684ff" stroke-opacity=".5"/><line x1="484.4" y1="36.4" x2="486.3" y2="75.0" stroke="#a684ff" stroke-opacity=".5"/><circle cx="449.1" cy="57.5" r="3" fill="#a684ff"/><circle cx="451.5" cy="34.7" r="3" fill="#a684ff"/><circle cx="484.4" cy="36.4" r="3" fill="#a684ff"/><circle cx="486.3" cy="75.0" r="3" fill="#a684ff"/>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">AGENTS</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">Voice Line</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a684ff">a phone line to my agents</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">Speech in and out inside a Durable Object. Agents post</text>
+  <text x="30" y="172">questions over HTTP, a bridge relays my answers into</text>
+  <text x="30" y="194">their coding sessions, and a Mattermost plugin starts</text>
+  <text x="30" y="216">the call.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">Workers · Agents SDK · D1</text>
+<rect x="390.8" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="397.8" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="404.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><rect x="411.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#a684ff">MID-SIZE</text>
+</g>
+</svg>

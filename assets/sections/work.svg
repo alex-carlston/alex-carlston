@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 48" width="1000" height="48" role="img" aria-label="Selected work">
+<title>Selected work</title>
+<defs>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3080ff" stop-opacity=".8"/><stop offset="1" stop-color="#3080ff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="g" cx="0" cy="24" r="360" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#155dfc" stop-opacity=".28"/><stop offset="1" stop-color="#155dfc" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="999" height="47" rx="12" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="999" height="47" rx="12" fill="url(#g)"/>
+<text x="22" y="30" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#00d3f3">02</text>
+<text x="56" y="30" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#71717a">//</text>
+<text x="84" y="31" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#e4e4e7">SELECTED WORK</text>
+<rect x="303" y="24" width="675" height="1" fill="url(#l)"/>
+</svg>

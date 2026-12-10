@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="SymDev: Tokenizer, analyzer and formatter written from scratch, an SSH session into Symitar, a VS Code extension, and a GitHub Action that checks every pull request on a test Sym. Stack: TypeScript · VS Code API · SSH">
+<title>SymDev</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a684ff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#a684ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#a684ff"/><stop offset="1" stop-color="#a684ff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<rect x="352" y="32" width="138" height="26" rx="13" fill="#a684ff" fill-opacity=".14" stroke="#a684ff" stroke-opacity=".55"/><text x="421" y="49" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#a684ff">SEE HOW ›</text>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">TOOLING</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">SymDev</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a684ff">a real toolchain for PowerOn</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">Tokenizer, analyzer and formatter written from</text>
+  <text x="30" y="172">scratch, an SSH session into Symitar, a VS Code</text>
+  <text x="30" y="194">extension, and a GitHub Action that checks every pull</text>
+  <text x="30" y="216">request on a test Sym.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">TypeScript · VS Code API · SSH</text>
+<rect x="390.8" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="397.8" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="404.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><rect x="411.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#a684ff">MID-SIZE</text>
+</g>
+</svg>

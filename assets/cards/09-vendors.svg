@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="Vendor Risk: Every document gets its own durable workflow: injection screen, classify, extract to a strict schema, verify against the text, match to a vendor. One database and one bucket per credit union. Stack: SvelteKit · Workflows · Queues">
+<title>Vendor Risk</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a684ff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#a684ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#a684ff"/><stop offset="1" stop-color="#a684ff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<line x1="475.5" y1="55.9" x2="458.7" y2="71.8" stroke="#a684ff" stroke-opacity=".5"/><line x1="458.7" y1="71.8" x2="434.0" y2="51.1" stroke="#a684ff" stroke-opacity=".5"/><line x1="434.0" y1="51.1" x2="458.9" y2="20.1" stroke="#a684ff" stroke-opacity=".5"/><circle cx="475.5" cy="55.9" r="3" fill="#a684ff"/><circle cx="458.7" cy="71.8" r="3" fill="#a684ff"/><circle cx="434.0" cy="51.1" r="3" fill="#a684ff"/><circle cx="458.9" cy="20.1" r="3" fill="#a684ff"/>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">AI PIPELINE</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">Vendor Risk</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a684ff">third-party risk as a service</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">Every document gets its own durable workflow:</text>
+  <text x="30" y="172">injection screen, classify, extract to a strict</text>
+  <text x="30" y="194">schema, verify against the text, match to a vendor.</text>
+  <text x="30" y="216">One database and one bucket per credit union.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">SvelteKit · Workflows · Queues</text>
+<rect x="413.0" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="420.0" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="427.0" y="260" width="4" height="12" rx="1.5" fill="#a684ff"/><rect x="434.0" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#a684ff">LARGE</text>
+</g>
+</svg>
