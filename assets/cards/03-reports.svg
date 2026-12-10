@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="Reports &amp; KPIs: KPI tiles with goals and On / Watch / Off status, 25 months of trends, branch comparisons and account survival curves. Built from nightly extract jobs, drillable, printable, one click to Excel. Stack: Lit · PowerOn · batch extracts">
+<title>Reports &amp; KPIs</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00d492" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#00d492" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#00d492"/><stop offset="1" stop-color="#00d492" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<rect x="352" y="32" width="138" height="26" rx="13" fill="#00d492" fill-opacity=".14" stroke="#00d492" stroke-opacity=".55"/><text x="421" y="49" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#00d492">SEE HOW ›</text>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">KPIS + DASHBOARDS</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">Reports &amp; KPIs</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#00d492">the board's numbers, inside Symitar</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">KPI tiles with goals and On / Watch / Off status, 25</text>
+  <text x="30" y="172">months of trends, branch comparisons and account</text>
+  <text x="30" y="194">survival curves. Built from nightly extract jobs,</text>
+  <text x="30" y="216">drillable, printable, one click to Excel.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">Lit · PowerOn · batch extracts</text>
+<rect x="390.8" y="260" width="4" height="12" rx="1.5" fill="#00d492"/><rect x="397.8" y="260" width="4" height="12" rx="1.5" fill="#00d492"/><rect x="404.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><rect x="411.8" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#00d492">MID-SIZE</text>
+</g>
+</svg>

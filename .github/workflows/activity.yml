@@ -1,0 +1,31 @@
+name: Refresh activity graph
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build assets/activity.svg
+        env:
+          # classic personal access token with only the read:user scope
+          ACTIVITY_TOKEN: ${{ secrets.ACTIVITY_TOKEN }}
+        run: |
+          if [ -z "$ACTIVITY_TOKEN" ]; then echo "ACTIVITY_TOKEN is not set, keeping the current graph"; exit 0; fi
+          node tools/build-activity.mjs
+      - name: Commit if it changed
+        run: |
+          git config user.name "activity-bot"
+          git config user.email "activity-bot@users.noreply.github.com"
+          git add assets/activity.svg
+          git diff --cached --quiet || (git commit -m "Refresh activity graph" && git push)

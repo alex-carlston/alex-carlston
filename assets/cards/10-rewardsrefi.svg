@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="RewardsRefi: Live auto-refinance rates for 71 of 73 Washington credit unions, with no credit pull on the shopper. Leads route to the best-fit partner, and a shopper who isn't approved is offered the next one. Stack: SvelteKit · D1 · Cloudflare">
+<title>RewardsRefi</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00d492" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#00d492" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#00d492"/><stop offset="1" stop-color="#00d492" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<line x1="468.4" y1="64.5" x2="444.6" y2="63.2" stroke="#00d492" stroke-opacity=".5"/><line x1="444.6" y1="63.2" x2="443.6" y2="32.4" stroke="#00d492" stroke-opacity=".5"/><line x1="443.6" y1="32.4" x2="485.4" y2="28.2" stroke="#00d492" stroke-opacity=".5"/><circle cx="468.4" cy="64.5" r="3" fill="#00d492"/><circle cx="444.6" cy="63.2" r="3" fill="#00d492"/><circle cx="443.6" cy="32.4" r="3" fill="#00d492"/><circle cx="485.4" cy="28.2" r="3" fill="#00d492"/>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">MARKETPLACE</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">RewardsRefi</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#00d492">the comparison site for credit unions</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">Live auto-refinance rates for 71 of 73 Washington</text>
+  <text x="30" y="172">credit unions, with no credit pull on the shopper.</text>
+  <text x="30" y="194">Leads route to the best-fit partner, and a shopper who</text>
+  <text x="30" y="216">isn't approved is offered the next one.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">SvelteKit · D1 · Cloudflare</text>
+<rect x="413.0" y="260" width="4" height="12" rx="1.5" fill="#00d492"/><rect x="420.0" y="260" width="4" height="12" rx="1.5" fill="#00d492"/><rect x="427.0" y="260" width="4" height="12" rx="1.5" fill="#00d492"/><rect x="434.0" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#00d492">LARGE</text>
+</g>
+</svg>

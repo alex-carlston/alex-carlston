@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 308" width="536" height="308" role="img" aria-label="Cuspire on Laravel: An accountability layer over the core's API: every posting audited, a needs-attention queue, tickets and a Filament console, on a typed SymXchange client of 1,300+ classes. PHPStan strict and mutation testing. Stack: Laravel · Filament · Postgres">
+<title>Cuspire on Laravel</title>
+<g transform="translate(8 8)">
+<defs>
+  <radialGradient id="g" cx="520" cy="0" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fcbb00" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#fcbb00" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#fcbb00"/><stop offset="1" stop-color="#fcbb00" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="#0f0f12" stroke="#27272a"/>
+<rect x=".5" y=".5" width="519" height="291" rx="16" fill="url(#g)"/>
+<rect x="30" y="1" width="90" height="2" fill="url(#bar)"/>
+<line x1="474.0" y1="44.8" x2="474.9" y2="67.8" stroke="#fcbb00" stroke-opacity=".5"/><line x1="474.9" y1="67.8" x2="442.2" y2="70.4" stroke="#fcbb00" stroke-opacity=".5"/><line x1="442.2" y1="70.4" x2="434.4" y2="32.3" stroke="#fcbb00" stroke-opacity=".5"/><circle cx="474.0" cy="44.8" r="3" fill="#fcbb00"/><circle cx="474.9" cy="67.8" r="3" fill="#fcbb00"/><circle cx="442.2" cy="70.4" r="3" fill="#fcbb00"/><circle cx="434.4" cy="32.3" r="3" fill="#fcbb00"/>
+<text x="30" y="50" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2.2" fill="#71717a">LARAVEL</text>
+<text x="30" y="96" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.4" fill="#fafafa">Cuspire on Laravel</text>
+<text x="30" y="121" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fcbb00">built twice, then moved to Cloudflare</text>
+<g font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">
+  <text x="30" y="150">An accountability layer over the core's API: every</text>
+  <text x="30" y="172">posting audited, a needs-attention queue, tickets and</text>
+  <text x="30" y="194">a Filament console, on a typed SymXchange client of</text>
+  <text x="30" y="216">1,300+ classes. PHPStan strict and mutation testing.</text>
+</g>
+<rect x="30" y="240" width="460" height="1" fill="#27272a"/>
+<text x="30" y="270" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e4e4e7" fill-opacity=".85">Laravel · Filament · Postgres</text>
+<rect x="413.0" y="260" width="4" height="12" rx="1.5" fill="#fcbb00"/><rect x="420.0" y="260" width="4" height="12" rx="1.5" fill="#fcbb00"/><rect x="427.0" y="260" width="4" height="12" rx="1.5" fill="#fcbb00"/><rect x="434.0" y="260" width="4" height="12" rx="1.5" fill="#27272a"/><text x="490" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".4" fill="#fcbb00">LARGE</text>
+</g>
+</svg>
